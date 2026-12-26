@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.13",
-    "hono": "^4.13.28",
+    "hono": "^5.0.5",
     "mariadb": "^3.5.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
